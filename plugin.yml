@@ -1,0 +1,11 @@
+name: SolarNPCs
+version: 1.0.0
+main: pl.solarcode.solarnpcs.SolarNPCs
+api-version: '1.21'
+author: solarcode
+softdepend: [SolarHolograms]
+commands:
+  solarnpc:
+    description: Zarzadzanie NPC i linkowanie z SolarHolograms
+    aliases: [snpc, npc]
+    permission: solarnpcs.admin
